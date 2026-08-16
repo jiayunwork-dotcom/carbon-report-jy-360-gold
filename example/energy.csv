@@ -1,0 +1,6 @@
+timestamp,source,amount,unit
+2026-01-02 09:15,electricity,120,kWh
+2026-01-05 14:30,natural_gas,80,m3
+2026-01-12 08:00,gasoline,40,L
+2026-02-03 10:45,diesel,25,L
+2026-02-18 17:20,coal,300,kg
