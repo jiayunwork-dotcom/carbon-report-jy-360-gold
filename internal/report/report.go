@@ -42,7 +42,7 @@ func ByMonth(records []parse.Record) (map[string]float64, error) {
 		if err != nil {
 			return nil, fmt.Errorf("invalid timestamp %q: %w", rec.Timestamp, err)
 		}
-		month := ts.Format("2006-1")
+		month := ts.Format("2006-01")
 		e, err := emission.Emission(rec)
 		if err != nil {
 			return nil, err
